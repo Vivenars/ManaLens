@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: ManaLens
+## Title-zhCN: ManaLens · 无限法力效率
+## Notes: Expected healing, damage or absorption per point of mana in spell tooltips
+## Notes-zhCN: 在技能提示中显示每点法力的期望治疗、伤害或吸收量
+## Author: 椰椰-熊猫酒仙
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Potion_76
+
+Data.lua
+Engine.lua
+Core.lua
